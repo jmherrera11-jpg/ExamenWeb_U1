@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title> Formulario</title>
+</head>
+
+<body style="background-color: #c2d2e9;">
+    <section>
+        <h2> Rellena el fomrulario </h2>
+    </section>
+    
+    <nav>
+        <a href="principal.html">Home</a>
+        <a href="fomrulario.html">Formulario</a>
+    </nav>
+    
+    <section class="formulario">
+        <form method="GET" action="../../index.html" style="color: #2754a7;">
+
+            <label for="Nombres">Nombres</label>
+            <input type="text" placeholder="Nombre y Apellido" id="Nombres" name="Nombres" required maxlength="16"
+                minlength="10">
+            <br>
+            <br>
+            <label for="Edad">Edad</label>
+            <input type="number" placeholder="Escribe tu edad" id="Edad" name="Edad" required>
+            <br>
+            <br>
+            <label for="Correo">Correo</label>
+            <input type="email" maxlength="10" placeholder="Escribe tu correo" id="email" name="email" required>
+            <br>
+            <br>
+            <label for="Fecha">Fecha de visita</label>
+            <input type="date" required> <br><br>
+
+            <label for="Tema">Tema</label>
+            <input type="text" id="Tema" name="Tema" required maxlength="15" minlength="5"
+                placeholder="Aqui escribe tu tema" id="tema" name="tema"><br><br>
+            <button type="submit" style="color: #feffff; background-color: #2754a7;"> Enviar </button>
+        </form>
+    </section>
+    
+    <footer>
+        <p> © Daat Devotional - Comnidad de Estudio Biblico</p>
+    </footer>
+</body>
+
+</html>
